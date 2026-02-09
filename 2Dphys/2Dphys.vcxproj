@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{8c53ce5e-17ed-4966-bcc1-3d151f34aa1b}</ProjectGuid>
+    <RootNamespace>My2Dphys</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(ProjectDir)</OutDir>
+    <IncludePath>C:\dev\Clipper2-main\CPP\Clipper2Lib\include;C:\Dev\freetype\freetype-windows-binaries-master\include;C:\Dev\glfw-3.3.9.bin.WIN64\include;C:\Dev\glm-master;C:\Dev\glew-2.1.0\include;C:\Dev\stbImage;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\Dev\freetype\freetype-windows-binaries-master\release dll\win64;C:\Dev\glfw-3.3.9.bin.WIN64\lib-vc2022;C:\Dev\glew-2.1.0\lib\Release\x64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>opengl32.lib;glfw3.lib;glew32.lib;freetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="Fiziks\shaders\Console - Copy (2).frag" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Clipper2-main\CPP\Clipper2Lib\src\clipper.engine.cpp" />
+    <ClCompile Include="Fiziks\Entitydebugrenderer.cpp" />
+    <ClCompile Include="Fiziks\App.cpp" />
+    <ClCompile Include="Fiziks\Camera.cpp" />
+    <ClCompile Include="Fiziks\FractureSystem.cpp" />
+    <ClCompile Include="Fiziks\GrabTool.cpp" />
+    <ClCompile Include="Fiziks\main.cpp" />
+    <ClCompile Include="Fiziks\PhysicsWorld.cpp" />
+    <ClCompile Include="Fiziks\Shader.cpp" />
+    <ClCompile Include="Fiziks\TextRenderer.cpp" />
+    <ClCompile Include="Fiziks\UI.cpp" />
+    <ClCompile Include="Fiziks\Input.cpp" />
+    <ClCompile Include="Fiziks\Renderer.cpp" />
+    <ClCompile Include="Fiziks\ImpactTool.cpp" />
+    <ClCompile Include="Fiziks\RigidBodyFactory.cpp" />
+    <ClCompile Include="Fiziks\RigidBodyRenderer.cpp" />
+    <ClCompile Include="Fiziks\TerrainRenderer.cpp" />
+    <ClCompile Include="Fiziks\FractureVisualizer.cpp" />
+    <ClCompile Include="Fiziks\ShapeDrawingTool.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Fiziks\Entitydebugrenderer.h" />
+    <ClInclude Include="Fiziks\ClipperWrapper.h" />
+    <ClInclude Include="Fiziks\App.h" />
+    <ClInclude Include="Fiziks\Camera.h" />
+    <ClInclude Include="Fiziks\CollisionDetection.h" />
+    <ClInclude Include="Fiziks\CollisionSystem.h" />
+    <ClInclude Include="Fiziks\Entity.h" />
+    <ClInclude Include="Fiziks\EntityManager.h" />
+    <ClInclude Include="Fiziks\FractureSystem.h" />
+    <ClInclude Include="Fiziks\GeometryUtils.h" />
+    <ClInclude Include="Fiziks\GrabTool.h" />
+    <ClInclude Include="Fiziks\PhysicsWorld.h" />
+    <ClInclude Include="Fiziks\RigidBody.h" />
+    <ClInclude Include="Fiziks\Shader.h" />
+    <ClInclude Include="Fiziks\TerrainManager.h" />
+    <ClInclude Include="Fiziks\TextRenderer.h" />
+    <ClInclude Include="Fiziks\UI.h" />
+    <ClInclude Include="Fiziks\Input.h" />
+    <ClInclude Include="Fiziks\Renderer.h" />
+    <ClInclude Include="Fiziks\ImpactTool.h" />
+    <ClInclude Include="Fiziks\RigidBodyFactory.h" />
+    <ClInclude Include="Fiziks\RigidBodyRenderer.h" />
+    <ClInclude Include="Fiziks\TerrainRenderer.h" />
+    <ClInclude Include="Fiziks\FractureVisualizer.h" />
+    <ClInclude Include="Fiziks\ShapeDrawingTool.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
